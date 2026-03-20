@@ -1,0 +1,272 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  font-size: 15px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: white;
+  padding: 12px 24px;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  background: #c0392b;
+}
+
+/* Auth pages */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.auth-box {
+  background: white;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 360px;
+}
+
+.auth-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-box input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.auth-box button {
+  padding: 10px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+.auth-box button:hover {
+  background: #34495e;
+}
+
+.auth-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-box p {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-box a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+/* Sheet page */
+.sheet-container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.progress-summary {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.progress-bar {
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #27ae60;
+  border-radius: 5px;
+  transition: width 0.3s;
+}
+
+/* Topic card */
+.topic-card {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.topic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: #2c3e50;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+}
+
+.topic-header h2 {
+  color: white;
+  font-size: 17px;
+  margin: 0;
+}
+
+.topic-header span {
+  font-size: 14px;
+}
+
+.topic-body {
+  padding: 0 0 8px;
+}
+
+/* Subtopic */
+.subtopic {
+  padding: 16px 20px 8px;
+  border-top: 1px solid #eee;
+}
+
+.subtopic h3 {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* Problem table */
+.problem-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.problem-table th {
+  text-align: left;
+  padding: 8px 10px;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.problem-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+.problem-row.done td {
+  background: #f0fdf4;
+  color: #777;
+  text-decoration: line-through;
+}
+
+.problem-row.done .level-badge {
+  opacity: 0.6;
+}
+
+.problem-row:hover td {
+  background: #fafafa;
+}
+
+.problem-row.done:hover td {
+  background: #ecfdf5;
+}
+
+.problem-table a {
+  color: #2980b9;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.problem-table a:hover {
+  text-decoration: underline;
+}
+
+.problem-table input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Level badge */
+.level-badge {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Misc */
+.error {
+  color: #e74c3c;
+  font-size: 14px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.center-text {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
